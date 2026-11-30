@@ -1,6 +1,6 @@
 {
-  "name": "Hatsune Mikuu",
-  "description": "poop master 6767 creation",
+  "name": "Hatsune Miku",
+  "description": "poop master 707 creation",
   "version": "1.0.0",
   "authors": [
     {
@@ -13,7 +13,7 @@
       "#1F7A72"
     ],
     "CONTEXT_MENU_BACKDROP_BACKGROUND": [
-      "#060A0ACC"
+      "#060A0A"
     ],
     "CHAT_BACKGROUND": [
       "#060A0A"
@@ -76,7 +76,7 @@
       "#111F1F"
     ],
     "BG_BACKDROP": [
-      "#060A0ACC"
+      "#060A0A"
     ],
     "HOME_BACKGROUND": [
       "#0B1414"
@@ -405,13 +405,7 @@
       "StatusStreaming": [
         "#1F7A72"
       ]
-    },
-    "customOverlays": true
+    }
   },
-  "spec": 2,
-  "background": {
-    "url": "https://cdn.jsdelivr.net/gh/backroomsa3-a11y/Idk@main/nx2bk2.gif",
-    "alpha": 0.35,
-    "blur": 0
-  }
+  "spec": 2
 }
