@@ -409,4 +409,11 @@
     "customOverlays": true
   },
   "spec": 2
+    "spec": 2,
+  "background": {
+    "url": "https://cdn.jsdelivr.net/gh/backroomsa3-a11y/Idk@main/nx2bk2.gif",
+    "alpha": 0.35,
+    "blur": 0
+  }
+}
   }
