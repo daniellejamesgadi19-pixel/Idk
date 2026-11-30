@@ -1,7 +1,7 @@
 {
   "name": "Hatsune Miku",
   "description": "poop master 707 creation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "raiden",
@@ -12,7 +12,7 @@
   "background": {
     "url": "https://cdn.jsdelivr.net/gh/backroomsa3-a11y/Idk@main/nx2bk2.gif",
     "alpha": 0.35,
-    "blur": 0.3
+    "blur": 0
   },
   "plus": {
     "version": 0,
@@ -31,10 +31,6 @@
       "StatusDND": ["#060A0A"],
       "StatusOffline": ["#060A0A"],
       "StatusStreaming": ["#1F7A72"]
-    },
-    "themes+": {
-      "customIconOverlays": true,
-      "customMessageMentionLineColor": true
     },
     "customOverlays": true
   },
